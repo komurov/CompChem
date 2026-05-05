@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+*.out
+*.log
+*.xyz
+*.sdf
+*.mol2
+*.tmp
